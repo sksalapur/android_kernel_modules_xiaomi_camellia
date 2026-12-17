@@ -80,3 +80,9 @@ prebuilt also cleared `TAINT_PROPRIETARY_MODULE` from the running kernel.
 ## Licence
 
 GPL-2.0, as the upstream MediaTek sources.
+
+---
+
+## VoltageOS 17 (`sksalapur`, branch `voltage-17`)
+
+Mirrored from [cristidclxvi/android_kernel_modules_xiaomi_camellia](https://github.com/cristidclxvi/android_kernel_modules_xiaomi_camellia) (`lineage-24.0`, `edb6d7d`) for [VoltageOS 17 on camellia](https://github.com/sksalapur/voltage_camellia). All credit for the MT6833 module bring-up, `gen4m` repeater hotspot (`edb6d7d`), country-code band fixes, and `4.14.357` compatibility goes to `cristidclxvi`, `fieldmar`, `OnePlus`, `LineageOS`, and `MediaTek`.
