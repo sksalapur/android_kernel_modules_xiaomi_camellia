@@ -1,4 +1,17 @@
-# camellia branch
+# Xiaomi camellia MT6833 connectivity kernel modules — VoltageOS 17
+
+**Active branch:** `voltage-17`  
+**Target:** Unofficial VoltageOS 6.4 / Android 17 (`cp2a`)  
+**Kernel:** `4.14.357-openela-perf-g485492fa315c`  
+**Kernel source:** https://github.com/sksalapur/android_kernel_xiaomi_camellia/tree/voltage-17  
+**Exact kernel commit:** https://github.com/sksalapur/android_kernel_xiaomi_camellia/commit/485492fa315c311bbe390e7910fcf2b7a884ce3d  
+**License:** GPL-2.0; see [COPYING](https://github.com/sksalapur/android_kernel_modules_xiaomi_camellia/blob/voltage-17/COPYING).
+
+The current VoltageOS 17 branch builds the MT6833 connectivity modules against the 4.14.357-openela kernel. The historical LineageOS 23.2 / 4.14.186 notes below are retained for provenance and are not the active release configuration.
+
+## Historical Notes
+
+### Earlier camellia branch
 
 Branch `lineage-23.2` builds the MediaTek connectivity kernel modules (WiFi,
 Bluetooth, GPS, FM) from source for the Xiaomi Redmi Note 10 5G / POCO M3 Pro
@@ -70,7 +83,7 @@ common -> connfem -> wlan/adaptor -> wlan/core/gen4m
 `fmradio/Build/mt6631_6635` is a symlink to `..`, so relative paths inside it
 resolve physically from `fmradio`.
 
-## Verified
+### Historical verification (kernel 4.14.186; not a VoltageOS 6.4 test)
 
 Built against kernel 4.14.186 and flashed to a Redmi Note 10 5G. All seven
 modules load, WiFi associates on both 2.4 and 5 GHz with the country code
@@ -83,6 +96,6 @@ GPL-2.0, as the upstream MediaTek sources.
 
 ---
 
-## VoltageOS 17 (`sksalapur`, branch `voltage-17`)
+## VoltageOS 17 integration (`sksalapur`, branch `voltage-17`)
 
 Mirrored from [cristidclxvi/android_kernel_modules_xiaomi_camellia](https://github.com/cristidclxvi/android_kernel_modules_xiaomi_camellia) (`lineage-24.0`, `edb6d7d`) for [VoltageOS 17 on camellia](https://github.com/sksalapur/voltage_camellia). All credit for the MT6833 module bring-up, `gen4m` repeater hotspot (`edb6d7d`), country-code band fixes, and `4.14.357` compatibility goes to `cristidclxvi`, `fieldmar`, `OnePlus`, `LineageOS`, and `MediaTek`.
